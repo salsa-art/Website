@@ -1,0 +1,176 @@
+body {
+    margin: 0;
+    height: 200vh;
+}
+
+h1{
+    margin:0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    font-weight: 100px;
+    color:rgb(45, 43, 43)
+}
+
+h2 {
+    margin: 20;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+.isi {
+    width: 100%;
+    max-width: none;
+}
+
+
+.Baris, .Baris2 {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.garis {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.garis a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #0645ad; =
+}
+
+.garis a.active {
+    border-bottom: 3px solid #333;
+    color: #000;
+}
+
+
+.menu-kiri {
+    display: flex;
+    gap: 30px;
+}
+
+
+.titik {
+    margin-left: 0; 
+}
+
+.paragraph{
+   
+    font-style: normal;
+    color: #54595d;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+
+p {     margin:5px;     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;     font-size: 14px;     font-weight: normal; }
+
+.namaa,
+.parag-2,
+.parag-3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 5px 0 15px 5px;
+    text-align: left;
+}
+
+.computer{
+    color: #36c;
+    text-decoration: none;
+}
+
+
+.kotak {
+    float: right;
+    width: 500px;
+    min-height: 600px;
+    margin: 0 20px 20px 30px;
+    border: 1px solid #a2a9b1;
+    background-color: #f8f2f2;
+    box-sizing: border-box;
+}
+
+.kotak img {
+    display: block;
+    width: 100px;
+    height: auto;
+    margin: 0 auto;
+}
+
+
+.kotak h3 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 10px;
+}
+
+.bahasa{
+    text-align: center;
+   height: 20px;
+   font-size: 10px;
+}
+
+.bahasa a{
+    text-decoration: none;
+}
+
+
+.kata{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10px;
+}
+
+.img {
+    font-size: 20px;
+}
+
+.kotak img {
+    width: 200px !important;
+    height: auto !important;
+}
+
+.infobox {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.infobox th {
+    text-align: left;
+    vertical-align: top;
+    font-weight: bold;
+    padding: 6px 10px 6px 0;
+    width: 35%;
+    font-size: 10px;
+}
+
+.infobox td {
+    text-align: left;
+    vertical-align: top;
+    padding: 6px 0;
+    font-size: 10px;
+}
+
+
+.infobox a {
+  color: #36c;
+  text-decoration: none;
+}
+
+.infobox a:hover {
+  text-decoration: underline;
+}
+
+.infobox abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+}
